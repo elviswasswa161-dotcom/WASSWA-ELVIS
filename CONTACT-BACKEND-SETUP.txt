@@ -1,0 +1,29 @@
+ICT ROOM CONTACT BACKEND
+========================
+
+The contact page now submits to contact.php using JavaScript fetch/AJAX.
+The permanent destination email is hard-coded in contact.php:
+
+    elviswasswa161@gmail.com
+
+Files involved:
+- contact.html  -> contact form
+- script.js     -> sends the form to contact.php without opening mailto
+- contact.php   -> validates the request and sends the email
+
+DEPLOYMENT
+----------
+1. Upload the entire website folder to a PHP-enabled web host.
+2. Keep contact.html, script.js and contact.php in the same website root.
+3. Open the live website and submit the Contact form.
+4. The server must support PHP's mail() function (or an SMTP/mail transport).
+
+IMPORTANT
+---------
+PHP cannot execute when the site is opened directly from a computer as a file.
+The contact backend works after deployment on a PHP-enabled web server.
+
+For best delivery reliability on production hosting, configure the host's SMTP
+service if its PHP mail() function is restricted. The destination remains:
+
+    elviswasswa161@gmail.com

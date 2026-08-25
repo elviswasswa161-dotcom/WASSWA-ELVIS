@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#073b8f"/><stop offset=".55" stop-color="#0875d1"/><stop offset="1" stop-color="#16c79a"/></linearGradient></defs>
+<rect width="760" height="190" rx="36" fill="#fff"/>
+<circle cx="95" cy="95" r="66" fill="url(#g)"/>
+<rect x="57" y="63" width="76" height="58" rx="8" fill="none" stroke="#fff" stroke-width="7"/>
+<path d="M70 78h50M70 95h34M70 111h22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="116" cy="111" r="5" fill="#ffd447"/>
+<text x="185" y="86" font-family="Arial" font-size="60" font-weight="900" fill="#071225">ICT</text>
+<text x="302" y="86" font-family="Arial" font-size="60" font-weight="900" fill="#0875d1">ROOM</text>
+<text x="187" y="125" font-family="Arial" font-size="17" font-weight="700" fill="#667085">UGANDA O'LEVEL • COMPETENCE • DIGITAL SKILLS</text>
+</svg>
